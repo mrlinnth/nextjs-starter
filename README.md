@@ -1,1 +1,1 @@
-# nextjs15-starter
+# nextjs-starter
